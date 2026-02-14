@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir:*)",
+      "Bash(move:*)",
+      "Bash(ren pvm pvm_main.py:*)",
+      "Bash(python:*)",
+      "Bash(del pvm)",
+      "Bash(pip install:*)",
+      "Bash(pvm --help:*)",
+      "Bash(pvm ls-remote:*)",
+      "Bash(pvm list:*)",
+      "Bash(pvm activate:*)",
+      "Bash(where:*)",
+      "Bash(switch_python_version.bat list:*)",
+      "Bash(python_switcher.bat list:*)",
+      "Bash(simple_python_switch.bat list:*)",
+      "Bash(simple_python_switch.bat current:*)",
+      "Bash(simple_python_switch.bat switch:*)",
+      "Bash(ultimate_python_switcher.bat list:*)",
+      "Bash(ultimate_python_switcher.bat switch:*)",
+      "Bash(smart_python_switcher.bat switch:*)"
+    ]
+  }
+}

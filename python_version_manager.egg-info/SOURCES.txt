@@ -1,0 +1,9 @@
+README.md
+setup.py
+pvm/__init__.py
+pvm/__main__.py
+python_version_manager.egg-info/PKG-INFO
+python_version_manager.egg-info/SOURCES.txt
+python_version_manager.egg-info/dependency_links.txt
+python_version_manager.egg-info/entry_points.txt
+python_version_manager.egg-info/top_level.txt
